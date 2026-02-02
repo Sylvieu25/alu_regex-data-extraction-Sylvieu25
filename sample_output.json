@@ -1,0 +1,26 @@
+{
+    "emails": [
+        "info@rwandatech.test",
+        "sales@kigalisolutions.co.rw"
+    ],
+    "urls": [
+        "https://kigalisolutions.co.rw/about",
+        "https://www.rwandatech.test"
+    ],
+    "phone_numbers": [],
+    "credit_cards": [
+        "5500 **** **** 0004",
+        "4111 **** **** 1111"
+    ],
+    "time": [
+        "10:00"
+    ],
+    "hashtags": [
+        "#KigaliSolutions",
+        "#RwandaTech"
+    ],
+    "html_tags": [
+        "</div>",
+        "<div class=\"company\">"
+    ]
+}

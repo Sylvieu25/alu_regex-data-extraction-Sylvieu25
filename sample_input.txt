@@ -1,0 +1,14 @@
+Welcome to RwandaTech Ltd!  
+Contact our support team at +250 784 123 456 or 0788 987 654.  
+Email us at info@rwandatech.test or sales@kigalisolutions.co.rw.  
+
+Your payment card 4111 1111 1111 1111 has been processed successfully.  
+Another card 5500-0000-0000-0004 is also on file.  
+
+The meeting with the finance team is scheduled at 10:00 AM.  
+
+Visit our website: https://www.rwandatech.test or https://kigalisolutions.co.rw/about  
+Follow us on social media: #RwandaTech #KigaliSolutions  
+
+HTML note example: <div class="company">RwandaTech Ltd</div>
+
